@@ -1,6 +1,6 @@
 # Global Health Care Hospital — Official Website
 
-Emergency-first, responsive, static multi-page website for **Global Health Care Hospital**, located at Dharmkata, Near Mewat Sohna–Bhiwadi Bypass Chowk, Nuh Road, Tauru, District Nuh, Haryana – 122105, India.
+Emergency-first, responsive, static multi-page website for **Global Health Care Hospital**, located at Nuh Road, Tauru, District Nuh, Haryana – 122105, India.
 
 ## Technical Stack
 

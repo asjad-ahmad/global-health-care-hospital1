@@ -250,7 +250,7 @@
     var primaryHref = contact.primaryPhoneHref || "tel:+919654147911";
     var mapsUrl =
       contact.googleMapsUrl ||
-      "https://www.google.com/maps/place/Global+health+care+hospital,Tauru+Nuh/@28.204572,76.9545249,113m/data=!3m1!1e3!4m6!3m5!1s0x390d31c55c264a9f:0xadfef2dbcaa43a77!8m2!3d28.2045015!4d76.9545611";
+      "https://www.google.com/maps/place/Global+health+care+hospital,Tauru+Nuh/@28.204572,76.9545249,91m/data=!3m1!1e3!4m6!3m5!1s0x390d31c55c264a9f:0xadfef2dbcaa43a77!8m2!3d28.2045015!4d76.9545611!16s%2Fg%2F11j80hnrkh?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D";
     var waHref =
       contact.whatsappHref ||
       "https://wa.me/919654147911?text=Hello%20Global%20Health%20Care%20Hospital%2C%20I%20need%20assistance.";

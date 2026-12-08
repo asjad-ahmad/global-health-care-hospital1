@@ -19,8 +19,8 @@ window.HOSPITAL_DATA = {
     registrationNumber: "553",
     registrationDate: "19 January 2019",
     listedUnder: "NIMA Haryana – Nuh Branch",
-    operatingHours: "Open 24 Hours, 7 Days a Week",
-    emergencyAvailability: "24/7 Emergency Services Available",
+    operatingHours: "24/7",
+    emergencyAvailability: "Open 24/7",
     // Replace logoPath with an authentic hospital logo file when available (e.g., "assets/images/logo.png")
     logoPath: null,
     logoIsPlaceholder: true,
@@ -29,17 +29,17 @@ window.HOSPITAL_DATA = {
 
   description: {
     paragraph1:
-      "Global Health Care Hospital is a general healthcare facility located at Dharmkata, near Mewat Sohna–Bhiwadi Bypass Chowk, Nuh Road, Tauru, District Nuh, Haryana. Established in 2019, the hospital is committed to providing accessible healthcare services with 24/7 availability.",
+      "Global Health Care Hospital is a general healthcare facility located at Nuh Road, Tauru, District Nuh, Haryana – 122105, India. Established in 2019, the hospital is committed to providing accessible healthcare services with 24/7 availability.",
     paragraph2:
       "The hospital offers round-the-clock emergency services, OPD consultations, general medicine, general surgery, basic pathology, pharmacy and ICU/observation facilities."
   },
 
   contact: {
     addressFull:
-      "Dharmkata, Near Mewat Sohna–Bhiwadi Bypass Chowk, Nuh Road, Tauru, District Nuh, Haryana – 122105, India",
+      "Nuh Road, Tauru, District Nuh, Haryana – 122105, India",
     addressShort:
-      "Dharmkata, Near Mewat Sohna–Bhiwadi Bypass Chowk, Nuh Road, Tauru, Nuh, Haryana 122105",
-    landmark: "Near Mewat Sohna–Bhiwadi Bypass Chowk, Nuh Road, Tauru",
+      "Nuh Road, Tauru, District Nuh, Haryana – 122105, India",
+    landmark: "Nuh Road, Tauru, District Nuh, Haryana – 122105, India",
     pinCode: "122105",
     primaryPhoneDisplay: "+91 96541 47911",
     primaryPhoneHref: "tel:+919654147911",
@@ -51,9 +51,9 @@ window.HOSPITAL_DATA = {
     email: "globalhealthcarehospital2017@gmail.com",
     emailHref: "mailto:globalhealthcarehospital2017@gmail.com",
     googleMapsUrl:
-      "https://www.google.com/maps/place/Global+health+care+hospital,Tauru+Nuh/@28.204572,76.9545249,113m/data=!3m1!1e3!4m6!3m5!1s0x390d31c55c264a9f:0xadfef2dbcaa43a77!8m2!3d28.2045015!4d76.9545611",
+      "https://www.google.com/maps/place/Global+health+care+hospital,Tauru+Nuh/@28.204572,76.9545249,91m/data=!3m1!1e3!4m6!3m5!1s0x390d31c55c264a9f:0xadfef2dbcaa43a77!8m2!3d28.2045015!4d76.9545611!16s%2Fg%2F11j80hnrkh?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D",
     googleMapsEmbedUrl:
-      "https://maps.google.com/maps?q=28.2045015,76.9545611&z=17&output=embed",
+      "https://maps.google.com/maps?q=28.2045015,76.9545611&z=18&output=embed",
     coordinates: {
       lat: 28.2045015,
       lng: 76.9545611
@@ -92,7 +92,7 @@ window.HOSPITAL_DATA = {
       icon: "siren",
       badge: "24/7 Available",
       summary:
-        "Round-the-clock emergency reception and immediate patient stabilization support available 24 hours a day, 7 days a week.",
+        "Round-the-clock emergency reception and immediate patient stabilization support available 24/7.",
       isEmergency: true
     },
     {
@@ -208,7 +208,7 @@ window.HOSPITAL_DATA = {
       category: "Hospital Exterior",
       title: "Hospital Exterior & Main Entrance",
       caption:
-        "Placeholder for authentic exterior photograph of Global Health Care Hospital at Dharmkata, Nuh Road, Tauru.",
+        "Placeholder for authentic exterior photograph of Global Health Care Hospital at Nuh Road, Tauru, District Nuh, Haryana – 122105, India.",
       imagePath: null,
       isPlaceholder: true
     },
