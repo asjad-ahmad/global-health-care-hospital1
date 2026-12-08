@@ -1,0 +1,16 @@
+{
+  "name": "Global Health Care Hospital, Tauru",
+  "short_name": "GHCH Tauru",
+  "description": "24/7 Emergency and General Healthcare Hospital in Tauru, District Nuh, Haryana.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0A2540",
+  "icons": [
+    {
+      "src": "/assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
