@@ -1,0 +1,7 @@
+# Robots.txt for Global Health Care Hospital, Tauru
+# Update the Sitemap URL below if you connect a custom domain.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://globalhealthcarehospital.netlify.app/sitemap.xml
